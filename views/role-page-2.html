@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Страница роли 2 - Редактор</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="nav-user">
+            <span class="user-greeting">Привет, {{user.username}}! ({{user.role.name}})</span>
+            <a href="/" class="btn">Главная</a>
+            <a href="/profile" class="btn">Профиль</a>
+            <a href="/roles-info" class="btn">Информация о ролях</a>
+            <a href="/logout" class="btn logout-btn">Выйти</a>
+        </div>
+        
+        <div class="page-header">
+            <h1>Страница роли 2: Редактор</h1>
+            <p class="role-description">Вы можете работать с файлами, но не можете редактировать профиль</p>
+        </div>
+        
+        <div class="role-content">
+            <div class="privileges">
+                <h2>Ваши привилегии:</h2>
+                <ul>
+                    <li>☺ Загрузка файлов</li>
+                    <li>☺ Просмотр файлов</li>
+                    <li>☺ Скачивание файлов</li>
+                    <li>❌ Редактирование профиля (только просмотр)</li>
+                    <li>❌ Управление пользователями</li>
+                    <li>☺ Доступ к страницам 2 и 3</li>
+                </ul>
+            </div>
+            
+            <div class="quick-links">
+                <h3>Доступные действия:</h3>
+                <div class="links-grid">
+                    <a href="/" class="btn">Загрузить файл</a>
+                    <a href="/files" class="btn">Мои файлы</a>
+                    <a href="/profile" class="btn">Просмотр профиля</a>
+                    <a href="/roles-info" class="btn">Информация о ролях</a>
+                </div>
+            </div>
+            
+            <div class="editor-info">
+                <h3>Информация для Редактора:</h3>
+                <p>Как редактор, вы можете загружать и скачивать файлы, но у вас нет прав на редактирование профиля или управление другими пользователями.</p>
+                <p>Для изменения вашего профиля или получения дополнительных прав обратитесь к администратору.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

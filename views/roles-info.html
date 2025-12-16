@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Информация о ролях</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="nav-user">
+            <span class="user-greeting">Привет, {{user.username}}! ({{user.role.name}})</span>
+            <a href="/" class="btn">Главная</a>
+            <a href="/profile" class="btn">Профиль</a>
+            <a href="/logout" class="btn logout-btn">Выйти</a>
+        </div>
+        
+        <h1>Информация о ролях в системе</h1>
+        
+        <div class="roles-overview">
+            <h2>Обзор ролей</h2>
+            <p>В системе реализовано 4 роли с разными уровнями доступа. Каждая роль имеет свои права и ограничения.</p>
+        </div>
+        
+        <div class="roles-table-container">
+            <h3>Таблица ролей и их прав:</h3>
+            <table class="roles-table">
+                <tr>
+                    <th>ID</th>
+                    <th>Название</th>
+                    <th>Код</th>
+                    <th>Описание</th>
+                    <th>Загрузка файлов</th>
+                    <th>Просмотр файлов</th>
+                    <th>Скачивание</th>
+                    <th>Редактирование профиля</th>
+                    <th>Управление пользователями</th>
+                </tr>
+                {{ROLES_TABLE}}
+            </table>
+        </div>
+        
+        <div class="pages-by-roles">
+            <h3>Страницы по ролям:</h3>
+            <div class="pages-grid">
+                <div class="page-card">
+                    <h4>Страница роли 1</h4>
+                    <p><strong>Доступ:</strong> Только для роли <span class="role-badge role-admin">Администратор</span></p>
+                    <p><strong>URL:</strong> <a href="/role-page-1">/role-page-1</a></p>
+                    <p>Полный доступ ко всем функциям системы</p>
+                </div>
+                
+                <div class="page-card">
+                    <h4>Страница роли 2</h4>
+                    <p><strong>Доступ:</strong> Только для роли <span class="role-badge role-editor">Редактор</span></p>
+                    <p><strong>URL:</strong> <a href="/role-page-2">/role-page-2</a></p>
+                    <p>Доступ к файлам, но без редактирования профиля</p>
+                </div>
+                
+                <div class="page-card">
+                    <h4>Страница роли 3</h4>
+                    <p><strong>Доступ:</strong> Для ролей <span class="role-badge role-viewer">Просмотрщик</span> и <span class="role-badge role-guest">Гость</span></p>
+                    <p><strong>URL:</strong> <a href="/role-page-3">/role-page-3</a></p>
+                    <p>Разный контент в зависимости от роли (минимальные права)</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="current-user-info">
+            <h3>Ваша текущая информация:</h3>
+            <p><strong>Роль:</strong> <span class="role-badge role-{{user.role.code}}">{{user.role.name}}</span></p>
+            <p><strong>Код роли:</strong> {{user.role.code}}</p>
+            
+            <div class="available-pages">
+                <h4>Доступные вам страницы по ролям:</h4>
+                <div class="pages-links">
+                    {{AVAILABLE_PAGES}}
+                </div>
+            </div>
+        </div>
+        
+        <a href="/" class="back-link">Вернуться на главную</a>
+    </div>
+</body>
+</html>

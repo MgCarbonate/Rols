@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Страница роли 3 - Гость</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="nav-user">
+            <span class="user-greeting">Привет, {{user.username}}! ({{user.role.name}})</span>
+            <a href="/" class="btn">Главная</a>
+            <a href="/profile" class="btn">Профиль</a>
+            <a href="/roles-info" class="btn">Информация о ролях</a>
+            <a href="/logout" class="btn logout-btn">Выйти</a>
+        </div>
+        
+        <div class="page-header">
+            <h1>Страница роли 3: Гость</h1>
+            <p class="role-description">Начальная роль с минимальными правами доступа</p>
+        </div>
+        
+        <div class="role-content">
+            <div class="privileges">
+                <h2>Ваши привилегии:</h2>
+                <ul>
+                    <li>❌ Загрузка файлов</li>
+                    <li>❌ Просмотр файлов</li>
+                    <li>❌ Скачивание файлов</li>
+                    <li>❌ Редактирование профиля</li>
+                    <li>☺ Ограниченный просмотр профиля</li>
+                    <li>☺ Доступ к странице 3</li>
+                </ul>
+            </div>
+            
+            <div class="guest-content">
+                <h3>Контент для Гостя:</h3>
+                <div class="content-box">
+                    <p>Добро пожаловать на страницу для роли <strong>Гость</strong>!</p>
+                    <p>Это начальная роль, которая назначается всем новым пользователям при регистрации.</p>
+                    <p>С этой ролью у вас есть минимальные права:</p>
+                    <ul>
+                        <li>Ограниченный доступ к просмотру профиля</li>
+                        <li>Нет доступа к файловой системе</li>
+                        <li>Нет возможности редактирования данных</li>
+                        <li>Только базовые информационные функции</li>
+                    </ul>
+                    <div class="upgrade-info">
+                        <h4>Хотите больше возможностей?</h4>
+                        <p>Для получения дополнительных прав (загрузка файлов, редактирование профиля и т.д.) обратитесь к администратору системы.</p>
+                        <p>Администратор может изменить вашу роль на <strong>Редактор</strong> или <strong>Просмотрщик</strong> в зависимости от ваших потребностей.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="available-actions">
+                <h3>Доступные вам действия:</h3>
+                <div class="links-grid">
+                    <a href="/profile" class="btn">Просмотр профиля</a>
+                    <a href="/roles-info" class="btn">Информация о ролях</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

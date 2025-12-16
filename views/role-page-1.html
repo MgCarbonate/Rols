@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Страница роли 1 - Администратор</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="nav-user">
+            <span class="user-greeting">Привет, {{user.username}}! ({{user.role.name}})</span>
+            <a href="/" class="btn">Главная</a>
+            <a href="/profile" class="btn">Профиль</a>
+            <a href="/roles-info" class="btn">Информация о ролях</a>
+            <a href="/logout" class="btn logout-btn">Выйти</a>
+        </div>
+        
+        <div class="page-header">
+            <h1>Страница роли 1: Администратор</h1>
+            <p class="role-description">Вы имеете полный доступ ко всем функциям системы</p>
+        </div>
+        
+        <div class="role-content">
+            <div class="privileges">
+                <h2>Ваши привилегии:</h2>
+                <ul>
+                    <li>☺ Полный доступ ко всем функциям</li>
+                    <li>☺ Загрузка и управление файлами</li>
+                    <li>☺ Редактирование профиля</li>
+                    <li>☺ Управление пользователями</li>
+                    <li>☺ Изменение ролей пользователей</li>
+                    <li>☺ Доступ ко всем страницам системы</li>
+                </ul>
+            </div>
+            
+            <div class="quick-links">
+                <h3>Быстрые ссылки:</h3>
+                <div class="links-grid">
+                    <a href="/" class="btn">Загрузить файл</a>
+                    <a href="/files" class="btn">Мои файлы</a>
+                    <a href="/profile/edit" class="btn">Редактировать профиль</a>
+                    <a href="/admin/users" class="btn">Управление пользователями</a>
+                    <a href="/roles-info" class="btn">Информация о ролях</a>
+                </div>
+            </div>
+            
+            <div class="admin-stats">
+                <h3>Статистика системы:</h3>
+                <p>Эта страница доступна только пользователям с ролью <strong>Администратор</strong>.</p>
+                <p>Вы можете управлять всеми аспектами системы, включая назначение ролей другим пользователям.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

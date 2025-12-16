@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход в систему</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Вход в систему</h1>
+        
+        <div class="demo-accounts">
+            <h3>Демо-аккаунты для тестирования:</h3>
+            <div class="accounts-grid">
+                <div class="account-card admin-card">
+                    <h4>Администратор</h4>
+                    <p><strong>Логин:</strong> admin</p>
+                    <p><strong>Пароль:</strong> admin123</p>
+                    <p>Полный доступ ко всем функциям</p>
+                </div>
+                
+                <div class="account-card editor-card">
+                    <h4>Редактор</h4>
+                    <p><strong>Логин:</strong> editor1</p>
+                    <p><strong>Пароль:</strong> editor123</p>
+                    <p>Работа с файлами, без редактирования профиля</p>
+                </div>
+                
+                <div class="account-card viewer-card">
+                    <h4>Просмотрщик</h4>
+                    <p><strong>Логин:</strong> viewer1</p>
+                    <p><strong>Пароль:</strong> viewer123</p>
+                    <p>Только просмотр профиля</p>
+                </div>
+            </div>
+        </div>
+        
+        <form action="/login" method="post" class="auth-form">
+            <div class="form-group">
+                <label for="username">Имя пользователя:</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Пароль:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            
+            <input type="submit" value="Войти">
+        </form>
+        
+        <p>Нет аккаунта? <a href="/register">Зарегистрироваться</a> (роль "Гость" по умолчанию)</p>
+        <p><a href="/">На главную</a></p>
+    </div>
+</body>
+</html>
